@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-compression-test",
+  "version": "1.0.0",
+  "description": "Compression testing and load testing for Cloudflare Workers",
+  "private": true,
+  "scripts": {
+    "test:load": "node loadTest.js",
+    "api:call": "node apiCall.js"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "compression",
+    "load-test",
+    "brotli",
+    "gzip",
+    "deflate"
+  ],
+  "author": "",
+  "license": "ISC"
+}
