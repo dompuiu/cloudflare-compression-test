@@ -1,0 +1,10 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "compression-test-decompression-stream",
+	"main": "src/index.js",
+	"compatibility_date": "2025-12-16",
+	"observability": {
+		"enabled": true,
+	},
+}
+
