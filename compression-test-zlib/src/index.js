@@ -1,4 +1,4 @@
-import { brotliDecompressSync, gunzipSync, inflateSync } from 'node:zlib';
+import { brotliDecompressSync, gunzipSync, inflateSync, unzstdSync } from 'node:zlib';
 
 export default {
 	async fetch(request, env, ctx) {
@@ -25,6 +25,9 @@ export default {
 						break;
 					case 'deflate':
 						decompressedBuffer = inflateSync(buffer);
+						break;
+					case 'zstd':
+						decompressedBuffer = unzstdSync(buffer);
 						break;
 					default:
 						throw new Error(`Unsupported Content-Encoding: ${contentEncoding}`);
